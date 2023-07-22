@@ -11,7 +11,7 @@ Single page imports allow you to put all your Raindrop bookmarks and bookmark hi
 
 https://github.com/phildenhoff/logseq-raindrop/assets/17505728/ea1e3c75-d16e-40ec-9ffe-60a7d5fcbb1d
 
-## Configuration option
+## Configuration options
 
 See the plugin settings menu for configuration options. Generally, you can modify:
 
@@ -19,4 +19,12 @@ See the plugin settings menu for configuration options. Generally, you can modif
 - The formatting (using mustache) for bookmark and highlights
 - How often, if at all, bookmarks are automatically synced
 - Which bookmarks to import (all, or only those with highlights)
+
+## Manual and automatic syncing
+
+When single-page imports are enabled, the Raindrop plugin will automatically sync new highlights from Raindrop every 30 minutes (by default). You can change this or disable it in the plugin settings.
+
+As well, you can manually sync by pressing the button in the plugin menu.
+
+https://github.com/phildenhoff/logseq-raindrop/assets/17505728/cf8cc798-b04f-435c-a229-771400e64039
 
