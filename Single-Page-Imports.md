@@ -4,6 +4,8 @@ Single page imports allow you to put all your Raindrop bookmarks and bookmark hi
 
 > ⚠️ Single page imports are brand new and relatively un-tested. There will be problems with using it. If you're OK with that, use it! When you run into issues, please report them here on GitHub.
 
+You first import will take a long time — it's importing everything in your Raindrop! If you want to only import recent bookmarks, you can change the "Last sync time" to some recent time.
+
 ## How to enable
 
 1. Open up plugin Settings
