@@ -2,6 +2,8 @@
 
 Single page imports allow you to put all your Raindrop bookmarks and bookmark highlights into one Logseq page, instead of across many per-bookmark pages.
 
+> ⚠️ Single page imports are brand new and relatively un-tested. There will be problems with using it. If you're OK with that, use it! When you run into issues, please report them here on GitHub.
+
 ## How to enable
 
 1. Open up plugin Settings
